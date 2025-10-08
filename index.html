@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dribbble Clone Hero</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="logo">Dribbble</div>
+    <nav>
+      <ul>
+        <li><a href="#">Explore</a></li>
+        <li><a href="#">Find Talent</a></li>
+        <li><a href="#">Get Hired</a></li>
+        <li><a href="#">Blog</a></li>
+      </ul>
+    </nav>
+    <div class="auth">
+      <a href="#" class="signup">Sign up</a>
+      <a href="#" class="login">Log in</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Discover the<br>World’s Top Designers</h1>
+      <p>
+        Explore work from the most talented and accomplished designers ready
+        to take on your next project.
+      </p>
+
+      <div class="search-tabs">
+        <button class="active">Shots</button>
+        <button>Designers</button>
+        <button>Services</button>
+      </div>
+
+      <div class="search-bar">
+        <input
+          type="text"
+          placeholder="What type of design are you interested in?"
+        />
+        <button class="search-btn">🔍</button>
+      </div>
+
+      <div class="popular">
+        <span>Popular:</span>
+        <button>dashboard</button>
+        <button>landing page</button>
+        <button>e-commerce</button>
+        <button>logo</button>
+        <button>card</button>
+        <button>icons</button>
+      </div>
+
+      <div class="match">
+        <button class="match-btn">
+          ✨ Get Matched Now <span class="new">NEW</span>
+        </button>
+        <p>
+          Tell us what you need and instantly get matched with world-class
+          talent ready to work on your project.
+        </p>
+      </div>
+    </div>
+
+   
+      <video class="video" src="https://cdn.dribbble.com/uploads/65464/original/55d8f62103d1ecc245b4dd35f264528c.mp4?1757356043"   autoplay loop muted></video>
+    
+  </section>
+<header class="filter-bar">
+    <div class="left-filters">
+      <select class="dropdown">
+        <option>Popular</option>
+        <option>New</option>
+        <option>Following</option>
+      </select>
+
+      <nav class="categories">
+        <a href="#" class="active">Discover</a>
+        <a href="#">Animation</a>
+        <a href="#">Branding</a>
+        <a href="#">Illustration</a>
+        <a href="#">Mobile</a>
+        <a href="#">Print</a>
+        <a href="#">Product</a>
+      </nav>
+    </div>
+
+    <button class="filter-btn">⚙️ Filters</button>
+  </header>
+
+  <!-- Gallery -->
+  <section class="gallery">
+    <!-- Card 1 -->
+    <div class="card">
+      <img src="https://cdn.dribbble.com/userupload/44816917/file/0ca3387fdb978734cc481d01f9c24271.png?format=webp&resize=400x300&vertical=center" alt="Design 1">
+        <div class="overlay">
+        <h3>Project Title</h3>
+        <p>Short description of the project.</p>
+        <div class="overlay-actions">
+          <button>View</button>
+          <button>Save</button>
+        </div>
+      </div>
+
+      <div class="card-info">
+        <div class="author">
+          <span class="dot">ö</span> Emote <span class="tag">TEAM</span>
+        </div>
+        <div class="stats">
+          <span>🤍 58</span>
+          <span>👁 3.3k</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="card">
+      <img src="https://cdn.dribbble.com/userupload/45222128/file/9dc4fc6a5f3168ea0da7d3dd1768802e.png?format=webp&resize=400x300&vertical=center" alt="Design 2">
+       <div class="overlay">
+        <h3>Project Title</h3>
+        <p>Short description of the project.</p>
+        <div class="overlay-actions">
+          <button>View</button>
+          <button>Save</button>
+        </div>
+      </div>
+      <div class="card-info">
+        <div class="author">
+          <span class="dot orange">●</span> Odama <span class="tag">TEAM</span>
+        </div>
+        <div class="stats">
+          <span>🤍 72</span>
+          <span>👁 3.9k</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="card">
+      <img src="https://cdn.dribbble.com/userupload/35400311/file/original-c817883b8a5746066970d02dce8fe181.png?format=webp&resize=400x300&vertical=center">
+      <div class="overlay">
+        <h3>Project Title</h3>
+        <p>Short description of the project.</p>
+        <div class="overlay-actions">
+          <button>View</button>
+          <button>Save</button>
+        </div>
+      </div>
+      <div class="card-info">
+        <div class="author">
+          <span class="dot black">⚫</span> Geex Arts <span class="tag">TEAM</span>
+        </div>
+        <div class="stats">
+          <span>🤍 189</span>
+          <span>👁 22.7k</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Add more cards as needed -->
+  </section>
+  
+</body>
+</html>
